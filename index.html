@@ -78,6 +78,23 @@
 </section>
 <section class="page" id="questions">
   <div class="intro"><span class="tag">إعداد الاختبارات</span><h2>بنك الأسئلة وإنشاء ملفات PDF</h2><p>أنشئ ورقة أسئلة قابلة للطباعة، مع نموذج إجابة اختياري.</p></div>
+  <form class="panel" id="headerSettingsForm">
+    <h3>إعدادات ترويسة الاختبار</h3>
+    <p class="hint">تُطبع الترويسة في الصفحة الأولى فقط، وتُحفظ إعداداتك على هذا الجهاز.</p>
+    <div class="fields">
+      <label>عنوان الاختبار<input name="examTitle" value="امتحان الفصل الأول"></label>
+      <label>اسم المحافظة / مديرية التربية<input name="governorate" value="مديرية التربية والتعليم في حلب"></label>
+      <label>اسم المجمع التربوي<input name="complex" value="المجمع التربوي في الأتارب"></label>
+      <label>اسم المدرسة<input name="school" value="مدرسة زهور الجيل الثانية"></label>
+      <label>العام الدراسي<input name="academicYear" value="2026 / 2027"></label>
+      <label>العلامة الكلية<input name="totalMark" type="number" min="1" value="100"></label>
+      <label>اسم الطالب<input name="studentName" placeholder="يُترك فارغاً ليكتب الطالب اسمه على الورقة"></label>
+      <label>الصف<input name="headerGrade" value="الخامس"></label>
+      <label>الشعبة<input name="section" placeholder="مثال: أ"></label>
+      <label>المادة<input name="headerSubject" value="اللغة العربية"></label>
+    </div>
+    <button class="primary" type="submit">حفظ إعدادات الترويسة</button>
+  </form>
   <form class="panel" id="questionForm"><div class="fields">
     <label>عنوان الورقة<input name="title" required placeholder="اختبار الوحدة الأولى"></label>
     <label>المادة<input name="subject" placeholder="الرياضيات"></label>
