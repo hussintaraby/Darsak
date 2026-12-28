@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#176b4b">
+<meta name="description" content="درسك: مساحة المعلم العربية لتحضير الدروس والاختبارات وأوراق العمل.">
+<title>درسك | مساحة المعلم</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><span class="logo">د</span><span><b>درسك</b><small>مساحة المعلم</small></span></div>
+  <div class="nav-title">القائمة الرئيسية</div>
+  <nav>
+    <button class="nav active" data-page="dashboard"><i>▦</i> لوحة التحكم</button>
+    <button class="nav" data-page="lessons"><i>▤</i> تحضير الدروس</button>
+    <button class="nav" data-page="exams"><i>☷</i> الاختبارات</button>
+    <button class="nav" data-page="worksheets"><i>▧</i> أوراق العمل</button>
+    <button class="nav" data-page="classes"><i>♧</i> الصفوف والشُعب</button>
+  </nav>
+  <div class="side-bottom"><div class="tip"><b>✦ تذكير لطيف</b><p>التخطيط الجيد يجعل وقت الحصة أكثر فائدة.</p></div><div class="profile"><span>ح</span><div><b>مساحة المعلم</b><small>الإصدار التجريبي</small></div></div></div>
+</aside>
+<main>
+<header class="topbar"><button id="menu" class="menu" aria-label="القائمة">☰</button><div><small>مرحباً بك في درسك</small><h1 id="heading">لوحة التحكم</h1></div><div class="top-actions"><span id="today"></span><span class="user">ح</span></div></header>
+<section class="page show" id="dashboard">
+  <div class="hero"><div><span class="tag">مساحتك التعليمية</span><h2>علّم بثقة،<br><em>ونظّم وقتك بذكاء.</em></h2><p>كل أدواتك التعليمية في مكان واحد وبواجهة عربية بسيطة.</p><button class="primary" data-open="lessons">＋ تحضير درس جديد</button></div><div class="hero-mark">د<span>✦</span></div></div>
+  <div class="section-head"><div><h2>ملخص أعمالك</h2><p>نظرة سريعة على محتواك التعليمي</p></div><button class="soft" id="backupBtn">تنزيل نسخة احتياطية</button></div>
+  <div class="stats"><article><span class="ico green">▤</span><small>الدروس</small><b id="lessonCount">0</b></article><article><span class="ico mint">☷</span><small>الاختبارات</small><b id="examCount">0</b></article><article><span class="ico gold">▧</span><small>أوراق العمل</small><b id="sheetCount">0</b></article><article><span class="ico blue">♧</span><small>الصفوف والشعب</small><b id="classCount">0</b></article></div>
+  <div class="section-head"><div><h2>اختصارات سريعة</h2><p>ابدأ بإنجاز مهمة جديدة</p></div></div>
+  <div class="shortcuts"><button data-open="lessons"><span class="ico green">▤</span><b>تحضير درس</b><small>الأهداف وخطوات الشرح والتقويم</small></button><button data-open="exams"><span class="ico mint">☷</span><b>إنشاء اختبار</b><small>تحديد الأسئلة والدرجة</small></button><button data-open="worksheets"><span class="ico gold">▧</span><b>ورقة عمل</b><small>نشاط أو تدريب للطلاب</small></button></div>
+  <div class="section-head"><div><h2>أحدث الإضافات</h2><p>آخر ما حفظته في درسك</p></div></div><div id="recent" class="empty">✧<b>مساحتك جاهزة للانطلاق</b><p>ستظهر أعمالك هنا بعد إضافتها.</p></div>
+</section>
+<section class="page" id="lessons"><div class="intro"><span class="tag">التخطيط والتعليم</span><h2>تحضير الدروس</h2><p>أنشئ تحضيراً منظماً واطبعه عند الحاجة.</p></div><form class="panel" id="lessonForm"><div class="fields">
+<label>عنوان الدرس<input name="title" required placeholder="مثال: زمن المضارع البسيط"></label><label>المادة<input name="subject" placeholder="اللغة العربية"></label>
+<label>الصف<select name="grade"><option>الصف الأول</option><option>الصف الثاني</option><option>الصف الثالث</option><option>الصف الرابع</option><option>الصف الخامس</option><option>الصف السادس</option><option>الصف السابع</option><option>الصف الثامن</option><option>الصف التاسع</option><option>أخرى</option></select></label><label>مدة الدرس<input name="duration" placeholder="45 دقيقة"></label>
+<label class="wide">الأهداف التعليمية<textarea name="goals" rows="3" placeholder="بنهاية الدرس، يُتوقع من الطالب أن..."></textarea></label><label class="wide">الوسائل التعليمية<textarea name="tools" rows="2" placeholder="السبورة، الكتاب، الصور..."></textarea></label><label class="wide">خطوات سير الدرس<textarea name="steps" rows="4" placeholder="التمهيد، عرض الدرس، الأنشطة والتطبيق..."></textarea></label><label class="wide">التقويم والواجب<textarea name="assessment" rows="3" placeholder="أسئلة التقويم والواجب المنزلي..."></textarea></label></div><button class="primary">حفظ التحضير</button></form></section>
+<section class="page" id="exams"><div class="intro"><span class="tag">قياس التعلّم</span><h2>الاختبارات</h2><p>نظّم بيانات الاختبار وتوزيع أسئلته.</p></div><form class="panel" id="examForm"><div class="fields">
+<label>عنوان الاختبار<input name="title" required placeholder="اختبار الوحدة الأولى"></label><label>المادة<input name="subject" placeholder="المادة الدراسية"></label><label>الصف<input name="grade" placeholder="الصف الخامس"></label><label>عدد الأسئلة<input name="count" type="number" min="1" max="100" value="20"></label><label>الدرجة الكلية<input name="mark" type="number" min="1" value="100"></label><label>التاريخ<input name="date" type="date"></label><label class="wide">توزيع الأسئلة أو الملاحظات<textarea name="notes" rows="4" placeholder="مثال: 10 اختيار من متعدد، 5 اختر الجملة الصحيحة، 5 أسئلة شرح..."></textarea></label></div><button class="primary">حفظ الاختبار</button></form></section>
+<section class="page" id="worksheets"><div class="intro"><span class="tag">أنشطة صفية</span><h2>أوراق العمل</h2><p>جهّز نشاطاً أو تدريباً مناسباً لطلابك.</p></div><form class="panel" id="sheetForm"><div class="fields">
+<label>عنوان الورقة<input name="title" required placeholder="ورقة عمل: أنواع الكلمة"></label><label>المادة<input name="subject" placeholder="المادة الدراسية"></label><label>الصف<input name="grade" placeholder="الصف الخامس"></label><label>نوع النشاط<select name="kind"><option>تدريبات</option><option>مراجعة</option><option>نشاط جماعي</option><option>واجب منزلي</option></select></label><label class="wide">التعليمات والمحتوى<textarea name="content" rows="6" placeholder="اكتب تعليمات النشاط والأسئلة هنا..."></textarea></label></div><button class="primary">حفظ ورقة العمل</button></form></section>
+<section class="page" id="classes"><div class="intro"><span class="tag">تنظيم الطلاب</span><h2>الصفوف والشُعب</h2><p>أضف الصفوف والشعب التي تدرّسها.</p></div><form class="panel" id="classForm"><div class="fields"><label>الصف<input name="grade" required placeholder="الصف الخامس"></label><label>الشعبة<input name="section" required placeholder="الأولى"></label><label>عدد الطلاب<input name="students" type="number" min="0" placeholder="28"></label></div><button class="primary">إضافة الصف</button></form><div id="classList" class="saved-list"></div></section>
+</main></div><div id="toast" class="toast" role="status"></div><script src="app.js"></script>
+</body></html>
