@@ -11,3 +11,11 @@
 .saved-item>span{min-width:0}.saved-item>span b{overflow-wrap:anywhere}
 .cancel-edit{font:inherit;cursor:pointer}
 @media(max-width:600px){.saved-item{align-items:flex-start;flex-direction:column}.record-actions{width:100%}.record-actions button{flex:1}}
+
+/* إضافات درسك */
+.assistant-panel{max-width:900px}.assistant-label{display:block;font-weight:700;margin-bottom:9px;color:#53675b}
+#assistantPrompt{width:100%;border:1px solid #dce8df;border-radius:8px;background:#fbfdfb;padding:12px;color:#263d30;font:inherit;resize:vertical}
+.assistant-actions{display:flex;gap:9px;margin-top:12px}.assistant-reply{white-space:pre-wrap;background:#f4f8f5;border:1px solid #dce8df;border-radius:10px;padding:16px;margin-top:16px;line-height:1.9;min-height:90px}.hint{font-size:11px;color:#829187;margin:12px 0 0;line-height:1.8}
+#questionForm .soft{font:inherit;font-size:12px;cursor:pointer;margin-top:12px}
+.saved-item small{display:block;margin-top:4px;line-height:1.7}
+@media(max-width:600px){.assistant-actions{flex-wrap:wrap}.assistant-actions button{flex:1}}

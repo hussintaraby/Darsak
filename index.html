@@ -16,6 +16,11 @@
     <button class="nav" data-page="exams"><i>☷</i> الاختبارات</button>
     <button class="nav" data-page="worksheets"><i>▧</i> أوراق العمل</button>
     <button class="nav" data-page="classes"><i>♧</i> الصفوف والشُعب</button>
+    <button class="nav" data-page="students"><i>♙</i> إدارة الطلاب</button>
+    <button class="nav" data-page="grades"><i>％</i> العلامات والتقييمات</button>
+    <button class="nav" data-page="timetable"><i>▦</i> جدول الحصص</button>
+    <button class="nav" data-page="questions"><i>✎</i> بنك الأسئلة وPDF</button>
+    <button class="nav" data-page="assistant"><i>✦</i> المساعد الشخصي</button>
   </nav>
   <div class="side-bottom"><div class="tip"><b>✦ تذكير لطيف</b><p>التخطيط الجيد يجعل وقت الحصة أكثر فائدة.</p></div><div class="profile"><span>ح</span><div><b>مساحة المعلم</b><small>الإصدار التجريبي</small></div></div></div>
 </aside>
@@ -38,5 +43,62 @@
 <section class="page" id="worksheets"><div class="intro"><span class="tag">أنشطة صفية</span><h2>أوراق العمل</h2><p>جهّز نشاطاً أو تدريباً مناسباً لطلابك.</p></div><form class="panel" id="sheetForm"><div class="fields">
 <label>عنوان الورقة<input name="title" required placeholder="ورقة عمل: أنواع الكلمة"></label><label>المادة<input name="subject" placeholder="المادة الدراسية"></label><label>الصف<input name="grade" placeholder="الصف الخامس"></label><label>نوع النشاط<select name="kind"><option>تدريبات</option><option>مراجعة</option><option>نشاط جماعي</option><option>واجب منزلي</option></select></label><label class="wide">التعليمات والمحتوى<textarea name="content" rows="6" placeholder="اكتب تعليمات النشاط والأسئلة هنا..."></textarea></label></div><button class="primary">حفظ ورقة العمل</button></form></section>
 <section class="page" id="classes"><div class="intro"><span class="tag">تنظيم الطلاب</span><h2>الصفوف والشُعب</h2><p>أضف الصفوف والشعب التي تدرّسها.</p></div><form class="panel" id="classForm"><div class="fields"><label>الصف<input name="grade" required placeholder="الصف الخامس"></label><label>الشعبة<input name="section" required placeholder="الأولى"></label><label>عدد الطلاب<input name="students" type="number" min="0" placeholder="28"></label></div><button class="primary">إضافة الصف</button></form><div id="classList" class="saved-list"></div></section>
+
+
+<section class="page" id="students">
+  <div class="intro"><span class="tag">متابعة المتعلمين</span><h2>إدارة الطلاب</h2><p>سجّل بيانات الطلاب واربطهم بالصف والشعبة.</p></div>
+  <form class="panel" id="studentForm"><div class="fields">
+    <label>اسم الطالب<input name="name" required placeholder="اسم الطالب الكامل"></label>
+    <label>الصف<input name="grade" required placeholder="الصف الخامس"></label>
+    <label>الشعبة<input name="section" placeholder="أ"></label>
+    <label>رقم ولي الأمر أو ملاحظة<input name="contact" placeholder="اختياري"></label>
+  </div><button class="primary">إضافة الطالب</button></form><div id="studentList" class="saved-list"></div>
+</section>
+<section class="page" id="grades">
+  <div class="intro"><span class="tag">التحصيل الدراسي</span><h2>العلامات والتقييمات</h2><p>سجّل علامة الطالب واحسب النسبة تلقائياً.</p></div>
+  <form class="panel" id="gradeForm"><div class="fields">
+    <label>اسم الطالب<input name="student" required placeholder="اسم الطالب"></label>
+    <label>المادة<input name="subject" required placeholder="المادة"></label>
+    <label>التقييم<input name="assessment" placeholder="اختبار قصير / مشاركة"></label>
+    <label>العلامة<input name="score" type="number" min="0" step="0.5" required placeholder="18"></label>
+    <label>من أصل<input name="outOf" type="number" min="1" step="0.5" required value="20"></label>
+    <label>التاريخ<input name="date" type="date"></label>
+    <label class="wide">ملاحظات<textarea name="notes" rows="2" placeholder="ملاحظات المعلم..."></textarea></label>
+  </div><button class="primary">حفظ التقييم</button></form><div id="gradeList" class="saved-list"></div>
+</section>
+<section class="page" id="timetable">
+  <div class="intro"><span class="tag">تنظيم الأسبوع</span><h2>جدول الحصص الأسبوعي</h2><p>أضف حصصك حسب اليوم والوقت والصف.</p></div>
+  <form class="panel" id="scheduleForm"><div class="fields">
+    <label>اليوم<select name="day"><option>الأحد</option><option>الاثنين</option><option>الثلاثاء</option><option>الأربعاء</option><option>الخميس</option><option>الجمعة</option><option>السبت</option></select></label>
+    <label>وقت الحصة<input name="time" required placeholder="08:00 - 08:45"></label>
+    <label>المادة<input name="subject" required placeholder="اللغة العربية"></label>
+    <label>الصف والشعبة<input name="grade" placeholder="الخامس - أ"></label>
+    <label class="wide">ملاحظات<textarea name="notes" rows="2"></textarea></label>
+  </div><button class="primary">إضافة إلى الجدول</button></form><div id="scheduleList" class="saved-list"></div>
+</section>
+<section class="page" id="questions">
+  <div class="intro"><span class="tag">إعداد الاختبارات</span><h2>بنك الأسئلة وإنشاء ملفات PDF</h2><p>أنشئ ورقة أسئلة قابلة للطباعة، مع نموذج إجابة اختياري.</p></div>
+  <form class="panel" id="questionForm"><div class="fields">
+    <label>عنوان الورقة<input name="title" required placeholder="اختبار الوحدة الأولى"></label>
+    <label>المادة<input name="subject" placeholder="الرياضيات"></label>
+    <label>الصف<input name="grade" placeholder="الصف السادس"></label>
+    <label>نوع السؤال<select name="kind"><option>اختيار من متعدد</option><option>صح أو خطأ</option><option>أكمل الفراغ</option><option>سؤال قصير</option><option>سؤال مقالي</option></select></label>
+    <label class="wide">نص السؤال<textarea name="question" required rows="3" placeholder="اكتب السؤال هنا..."></textarea></label>
+    <label class="wide">الخيارات (اختياري، اكتب كل خيار في سطر)<textarea name="choices" rows="3" placeholder="أ) ...&#10;ب) ...&#10;ج) ..."></textarea></label>
+    <label class="wide">الإجابة الصحيحة / نموذج الإجابة<textarea name="answer" rows="2" placeholder="الإجابة الصحيحة..."></textarea></label>
+    <label>الدرجة<input name="mark" type="number" min="0" step="0.5" value="1"></label>
+  </div><button class="primary">إضافة السؤال</button> <button class="soft" type="button" id="printQuestions">طباعة ورقة الأسئلة / حفظ PDF</button> <button class="soft" type="button" id="printAnswers">طباعة نموذج الإجابة</button></form>
+  <div id="questionList" class="saved-list"></div>
+</section>
+<section class="page" id="assistant">
+  <div class="intro"><span class="tag">رفيقك في التعليم</span><h2>المساعد الشخصي للمعلم</h2><p>مساعد تجريبي داخل المتصفح لتنظيم الأفكار وتجهيز مسودات تعليمية.</p></div>
+  <div class="panel assistant-panel">
+    <label class="assistant-label" for="assistantPrompt">ما المهمة التي تريد المساعدة فيها؟</label>
+    <textarea id="assistantPrompt" rows="4" placeholder="مثال: اقترح خطة درس عن الكسور للصف الرابع مع نشاط وتقويم..."></textarea>
+    <div class="assistant-actions"><button class="primary" id="askAssistant">ساعدني</button><button class="soft" id="clearAssistant">مسح</button></div>
+    <div id="assistantReply" class="assistant-reply" aria-live="polite">اكتب طلبك، وسأجهز لك قالباً أولياً يمكنك تعديله.</div>
+    <p class="hint">ملاحظة: هذه نسخة مساعدة محلية بقوالب إرشادية وليست اتصالاً بنموذج ذكاء اصطناعي مباشر. يمكن ربطها بخدمة ذكاء اصطناعي لاحقاً بعد إعداد اتصال آمن.</p>
+  </div>
+</section>
 </main></div><div id="toast" class="toast" role="status"></div><script src="app.js"></script>
 </body></html>
